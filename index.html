@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lhasa Cafe &amp; Restaurant · Majnu Ka Tila, Delhi</title>
+<meta name="description" content="Breakfast, Tibetan bread, pizza, coffee and butter tea at Lhasa Cafe, New Aruna Colony, Majnu Ka Tila.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--m:#6c1c22;--md:#3d0e12;--c:#f5eee0;--w:#a8692f;--g:#e3b23c;--ink:#231512;--bg:#f5eee0;--fg:#231512;--card:#fffaf0}
+body.noon{--bg:#e9f0ee;--card:#fff}
+body.eve{--bg:#1c1114;--fg:#f5eee0;--card:#2b191d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Figtree,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;transition:background .8s,color .8s;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(32px,5vw,60px)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.note{background:var(--md);color:#f1d9c4;font-size:12px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 5vw;background:var(--m);color:var(--c)}
+.logo{font-family:'Young Serif';font-size:23px;white-space:nowrap}
+.logo small{display:block;font-family:Figtree;font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.75}
+nav a{color:inherit;text-decoration:none;margin-right:24px;font-size:14px;font-weight:600}
+.ob{background:var(--g);color:var(--ink);border:0;border-radius:99px;padding:10px 18px;font-weight:700;white-space:nowrap}
+.valance{height:22px;background:radial-gradient(circle at 18px 0,var(--m) 17px,transparent 18px) 0 0/36px 22px repeat-x}
+.hero{position:relative;padding:40px 5vw 80px;display:grid;grid-template-columns:1fr 1.05fr;gap:5vw;align-items:center;margin-top:-22px}
+.cloud{position:absolute;opacity:.16;color:var(--m);pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+body.eve .cloud{color:var(--g)}
+@keyframes drift{to{transform:translateX(70px)}}
+.hero h1{font-size:clamp(44px,6.4vw,92px)}
+.hero h1 em{font-style:normal;color:var(--w)}
+.hero p{max-width:480px;margin:22px 0 28px;font-size:18px}
+.btn{display:inline-block;background:var(--m);color:var(--c);padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:700;border:2px solid var(--m)}
+body.eve .btn{background:var(--g);border-color:var(--g);color:var(--ink)}
+.btn.o{background:transparent!important;color:inherit!important;margin-left:8px;border-color:currentColor!important}
+.facts{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap}
+.facts b{display:block;font-family:'Young Serif';font-size:26px;font-weight:400}
+.facts span{font-size:13px;opacity:.75}
+.window{position:relative;padding:22px;background:#171011;clip-path:polygon(7% 0,93% 0,100% 100%,0 100%);box-shadow:0 30px 60px #0005}
+.window img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.window:before{content:"";position:absolute;inset:0 6% auto;height:14px;background:repeating-linear-gradient(90deg,var(--c) 0 12px,var(--m) 12px 24px)}
+section{padding:90px 5vw;position:relative}
+.lead{max-width:560px;margin-top:12px;opacity:.85}
+.dial{display:flex;gap:6px;background:var(--card);padding:6px;border-radius:99px;width:max-content;max-width:100%;margin:30px 0;box-shadow:0 8px 24px #0002}
+.dial button{border:0;background:none;padding:11px 22px;border-radius:99px;font-weight:700}
+.dial button.on{background:var(--m);color:var(--c)}
+.sun{height:90px;position:relative;margin-bottom:10px}
+.sun i{position:absolute;width:56px;height:56px;border-radius:50%;background:#f4b942;box-shadow:0 0 50px #f4b942;left:6%;top:30px;transition:all 1s cubic-bezier(.5,0,.2,1)}
+body.noon .sun i{left:calc(50% - 28px);top:0;background:#ffd54a}
+body.eve .sun i{left:calc(94% - 56px);top:30px;background:#f3ead6;box-shadow:0 0 40px #f3ead688}
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dish{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px #0001;animation:up .6s both}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.dish img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dish div{padding:13px 15px}
+.dish h3{font-size:18px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-weight:700}
+.add{width:36px;height:36px;border-radius:50%;border:0;background:var(--g);color:var(--ink);font-size:21px;line-height:1;flex:none}
+.wheelsec{background:var(--md);color:var(--c);text-align:center}
+.wheels{display:flex;justify-content:center;gap:clamp(10px,4vw,56px);margin:44px 0 28px}
+.wh{width:min(200px,28vw);text-align:center}
+.drum{position:relative;height:clamp(150px,20vw,230px);border-radius:14px;overflow:hidden;background:repeating-linear-gradient(90deg,#8d4b1e 0 14px,#d99a3d 14px 22px,#8d4b1e 22px 36px);box-shadow:inset 22px 0 30px #0009,inset -22px 0 30px #0009;border-block:12px solid var(--g)}
+.drum.spin{animation:turn .25s linear infinite}
+@keyframes turn{to{background-position:72px 0}}
+.drum span{position:absolute;left:6%;right:6%;top:50%;transform:translateY(-50%);background:var(--c);color:var(--md);border-radius:8px;padding:10px 4px;font-family:'Young Serif';font-size:clamp(12px,1.5vw,18px);line-height:1.2}
+.wh small{display:block;margin-top:10px;letter-spacing:.2em;text-transform:uppercase;font-size:11px;opacity:.7}
+.wheelsec .btn{background:var(--g);border-color:var(--g);color:var(--ink)}
+.combo{min-height:30px;margin-top:20px;font-size:18px}
+.book{max-width:980px;margin:36px auto 0;display:grid;grid-template-columns:1fr 34px 1fr;perspective:1600px;color:var(--ink)}
+.page{background:#fffaf0 radial-gradient(circle at 30px 30px,#0000 13px,#6c1c220c 14px 18px,#0000 19px) 0 0/70px 70px;padding:30px;min-height:480px;box-shadow:0 20px 50px #0003}
+.page.l{border-radius:12px 0 0 12px;transform-origin:right}.page.r{border-radius:0 12px 12px 0;transform-origin:left}
+.page.flip{animation:flip .55s ease}
+@keyframes flip{50%{transform:rotateY(14deg) scale(.98);filter:brightness(.85)}}
+.spine{background:#e6dccb;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}
+.spine i{width:44px;height:7px;border-radius:9px;background:linear-gradient(#bbb,#222)}
+.page h3{color:var(--m);font-size:24px;margin-bottom:12px;border-bottom:3px solid var(--m);display:inline-block}
+.it{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px dashed #6c1c2233}
+.it .add{width:28px;height:28px;font-size:17px}
+.tabs{display:flex;gap:8px;overflow-x:auto;max-width:980px;margin:28px auto 0;padding-bottom:6px}
+.tabs button{border:2px solid currentColor;background:none;border-radius:99px;padding:8px 17px;font-weight:700;white-space:nowrap}
+.tabs button.on{background:var(--g);border-color:var(--g);color:var(--ink)}
+.fine{font-size:13px;opacity:.7;text-align:center;margin-top:18px}
+.rooms{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:36px}
+.rooms figure{position:relative;border-radius:14px;overflow:hidden;grid-column:span 4;height:330px}
+.rooms figure.big{grid-column:span 8}
+.rooms img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.rooms figure:hover img{transform:scale(1.07)}
+figcaption{position:absolute;left:12px;bottom:12px;background:var(--c);color:var(--ink);padding:5px 12px;border-radius:6px;font-weight:700;font-size:13px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;background:var(--m);color:var(--c)}
+.visit img{border-radius:14px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.visit dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;margin-top:18px}
+.visit dd{font-size:18px}
+.visit a{color:var(--c)}
+footer{padding:34px 5vw 100px;text-align:center;font-size:13px;opacity:.75}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;background:#25d366;color:#062e15;font-weight:700;padding:14px 20px;border-radius:99px;text-decoration:none;box-shadow:0 10px 24px #0004}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fffaf0;color:var(--ink);z-index:60;transform:translateX(105%);visibility:hidden;transition:.35s;display:flex;flex-direction:column;padding:22px;overflow:auto}
+.drawer.open{transform:none;visibility:visible;box-shadow:0 0 0 100vmax #0008}
+.drawer input,.drawer select{width:100%;padding:12px;border:1px solid #0003;border-radius:8px;margin-top:8px;background:#fff}
+.line{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #0001}
+.line button{border:1px solid #0003;background:none;border-radius:6px;width:26px;height:26px;margin:0 4px}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:50;white-space:nowrap}
+.toast.on{opacity:1}
+@media(max-width:860px){nav{display:none}.hero,.visit{grid-template-columns:1fr}.dishes{grid-template-columns:1fr 1fr;gap:12px}section{padding:64px 5vw}.book{grid-template-columns:1fr}.spine{display:none}.page{min-height:0;padding:22px}.page.l{border-radius:12px 12px 0 0}.page.r{border-radius:0 0 12px 12px}.rooms figure,.rooms figure.big{grid-column:span 12;height:250px}.dial button{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="note">Design preview by Kavimir · photos from the café's Google listing · prices read from photos of your menus, please confirm</div>
+<header><div class="logo">Lhasa Cafe<small>&amp; Restaurant · Majnu Ka Tila</small></div><nav><a href="#day">Your day</a><a href="#spin">Spin</a><a href="#menu">Menu</a><a href="#rooms">Inside</a><a href="#visit">Visit</a></nav><button class="ob" id="open">Order <span id="n">0</span></button></header>
+<div class="valance"></div>
+<main>
+<div class="hero">
+<svg class="cloud" style="top:40px;left:-20px;width:260px" viewBox="0 0 200 90" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M10 70h170M40 70c-30-8-18-48 12-40 0-30 52-34 56-4 24-20 58 8 36 30M70 45c14-14 34 8 16 14-8 2-13-6-7-10"/></svg>
+<svg class="cloud" style="bottom:10px;right:10%;width:200px;animation-delay:-6s" viewBox="0 0 200 90" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M10 70h170M40 70c-30-8-18-48 12-40 0-30 52-34 56-4 24-20 58 8 36 30M70 45c14-14 34 8 16 14-8 2-13-6-7-10"/></svg>
+<div><h1>Butter tea in the morning. <em>Cheesecake</em> by night.</h1><p>A Tibetan café and restaurant in New Aruna Colony, with breakfast plates, thukpa and momos, thin crust pizza and a proper coffee.</p>
+<a class="btn" href="#menu">Open the menu</a><a class="btn o" href="#rooms">Look inside</a>
+<div class="facts"><div><b>4.0 ★</b><span>634 Google reviews</span></div><div><b>7:30 AM</b><span>Opening time on Google</span></div><div><b>₹200–400</b><span>per person, as reported</span></div></div></div>
+<div class="window"><img src="img/front.jpg" alt="The Lhasa Cafe shopfront with carved wooden windows"></div>
+</div>
+
+<section id="day"><h2>What time is it at your table?</h2><p class="lead">Move the sun. The menu and the light change with it.</p>
+<div class="dial" role="tablist"><button data-t="morn" class="on">Morning</button><button data-t="noon">Afternoon</button><button data-t="eve">Evening</button></div>
+<div class="sun"><i></i></div><div class="dishes" id="dishes"></div></section>
+
+<section class="wheelsec" id="spin"><h2>Can't decide? Give the wheels a turn.</h2>
+<div class="wheels"><div class="wh"><div class="drum"><span>Butter Tea</span></div><small>Sip</small></div><div class="wh"><div class="drum"><span>Honey Chilli Potato</span></div><small>Plate</small></div><div class="wh"><div class="drum"><span>Chocolate Brownie</span></div><small>Sweet</small></div></div>
+<button class="btn" id="go">Spin the wheels</button> <button class="btn" id="take" hidden>Add all three</button><p class="combo" id="combo" aria-live="polite"></p></section>
+
+<section id="menu"><h2 style="text-align:center">The menu book</h2><div class="tabs" id="tabs"></div>
+<div class="book"><div class="page l" id="pl"></div><div class="spine"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="page r" id="pr"></div></div>
+<p class="fine">A selection from your menus. Thukpa, momo and Chinese dishes can be added with your current prices.</p></section>
+
+<section id="rooms"><h2>Cloud walls, prayer wheels, floor cushions</h2><p class="lead">Dine in, take away or have it delivered.</p>
+<div class="rooms"><figure class="big"><img loading="lazy" src="img/cloud.jpg" alt="Dining room with painted wall and clouds"><figcaption>The painted wall</figcaption></figure><figure><img loading="lazy" src="img/garden.jpg" alt="Outdoor garden seating"><figcaption>Garden seats</figcaption></figure><figure><img loading="lazy" src="img/yellow.jpg" alt="Low seating with cushions and warm lamps"><figcaption>Low seating</figcaption></figure><figure class="big"><img loading="lazy" src="img/wheels.jpg" alt="A row of prayer wheels beside the dining area"><figcaption>The prayer wheel rail</figcaption></figure><figure><img loading="lazy" src="img/steamer.jpg" alt="Lifting the lid of a bamboo steamer"><figcaption>Straight from the steamer</figcaption></figure><figure><img loading="lazy" src="img/thukpa.jpg" alt="A bowl of thukpa"><figcaption>Thukpa</figcaption></figure><figure><img loading="lazy" src="img/momo.jpg" alt="Plate of momos with sauce"><figcaption>Momos</figcaption></figure></div></section>
+
+<section class="visit" id="visit"><div><h2>Find us in the lanes</h2><dl><dt>Address</dt><dd>House no 15/16, New Camp, New Aruna Colony, Majnu Ka Tila, Delhi 110054</dd><dt>Phone &amp; WhatsApp</dt><dd><a href="tel:+919899559544">098995 59544</a></dd><dt>Service</dt><dd>Dine-in · Takeaway · Delivery</dd></dl><p style="margin-top:26px"><a class="btn" style="background:var(--g);border-color:var(--g);color:var(--ink)" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lhasa+Cafe+Majnu+Ka+Tila">Directions</a></p></div><img loading="lazy" src="img/hall.jpg" alt="Inside Lhasa Cafe near the counter"></section>
+</main>
+<footer>Lhasa Cafe &amp; Restaurant · Design preview made by Kavimir. Opening hours and prices to be confirmed by the café.</footer>
+<a class="fab" target="_blank" rel="noopener" href="https://wa.me/919899559544?text=Hi%20Lhasa%20Cafe!">WhatsApp</a>
+<div class="toast" id="toast"></div>
+<aside class="drawer" id="drawer" aria-label="Your order"><div class="line" style="border:0"><h3>Your order</h3><button id="x" aria-label="Close">✕</button></div><div id="lines"></div><div class="line"><b>Total</b><b id="tot">₹0</b></div><select id="type"><option>Takeaway</option><option>Dine-in</option><option>Delivery</option></select><input id="nm" placeholder="Your name"><input id="ph" placeholder="Phone number" inputmode="tel"><button class="btn" id="send" style="margin-top:14px;background:var(--m);color:#fff;border-color:var(--m)">Send on WhatsApp</button><p class="fine" id="err"></p></aside>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const day={morn:[['English Breakfast (veg)',250,'breakfast'],['Puri Breakfast',180,'puri'],['Pancakes with Honey',160,'pancake'],['Cappuccino',140,'coffee']],noon:[['Margherita Pizza, 8 inch',220,'pizza'],['Peri Peri Fries',210,'fries'],['Nutella Waffle',220,'waffle'],['Bubble Tea',190,'drinks']],eve:[['Honey Chilli Chicken',260,'chilli'],['Cafe Latte',150,'latte'],['Set Cheesecake',190,'cheese'],['Chocolate Brownie',120,'brownie']]};
+const book={'Breakfast':[['Breakfast',[['English Breakfast (veg)',250],['American Breakfast',280],['Lhasa Tibetan Breakfast',180],['Puri Breakfast',180],['Breakfast Bowl',200]]],['Pancake & Waffle',[['Plain Pancake / Honey',160],['Banana Pancake',180],['Nutella Pancake',220],['Waffle',190],['Nutella Waffle',220],['Tibetan Bread (1 pc)',30]]]],
+'Pizza & Pasta':[['Thin crust, 8 inch',[['Classic Margherita',220],['Peri Peri Veg',260],['Country House',280],['Chicken Peri Peri',330],['B.B.Q Chicken',330]]],['Pasta & Bites',[['Arrabiata Pasta (veg)',300],['Mushroom Alfredo (veg)',300],['Garlic Bread with Cheese',150],['Veg Club Sandwich',250],['Peri Peri Fries',210]]]],
+'Starters & Mains':[['Starters',[['Veg Spring Roll',200],['Honey Chilli Potato',210],['Tofu Kun Pao',250],['Honey Chilli Chicken',260],['Drums of Heaven',280],['Korean Fried Chicken',350]]],['Main course',[['Grilled Vegetable',300],['Mushroom Stroganoff',320],['Cottage Cheese Steak',330],['Chicken Stroganoff',360],['Fish & Chips',350]]]],
+'Cafe & Sweet':[['Tea & Coffee',[['Tibetan Butter Tea',50],['Chai',40],['Ginger Lemon Honey Tea',90],['Cappuccino',140],['Cold Coffee',140],['Bubble Tea',190]]],['Cake & Dessert',[['Set Cheesecake',190],['Mud Cake',120],['Chocolate Brownie',120],['Brownie with Ice Cream',200],['Carrot Cake',110]]]]};
+const cart={};const money=v=>'₹'+v.toLocaleString('en-IN');
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),1500)}
+function add(n,p,q){cart[n]=cart[n]||{p,q:0};cart[n].q++;draw();if(!q)toast(n+' added')}
+function draw(){let t=0,c=0,h='';for(const n in cart){const i=cart[n];t+=i.p*i.q;c+=i.q;h+=`<div class="line"><span>${n}<br><small>${money(i.p)}</small></span><span><button data-d="${n}">−</button>${i.q}<button data-i="${n}">+</button></span></div>`}$('#lines').innerHTML=h||'<p style="padding:14px 0">Nothing yet.</p>';$('#tot').textContent=money(t);$('#n').textContent=c}
+function time(k){document.body.className=k==='morn'?'':k;$$('.dial button').forEach(b=>b.classList.toggle('on',b.dataset.t===k));$('#dishes').innerHTML=day[k].map((d,i)=>`<article class="dish" style="animation-delay:${i*.08}s"><img src="img/${d[2]}.jpg" alt="${d[0]}"><div><h3>${d[0]}</h3><p class="row">${money(d[1])}<button class="add" data-a="${d[0]}" data-p="${d[1]}" aria-label="Add ${d[0]}">+</button></p></div></article>`).join('')}
+function open(k){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.textContent===k));[['#pl',0],['#pr',1]].forEach(([id,i])=>{const el=$(id),s=book[k][i];el.classList.remove('flip');void el.offsetWidth;el.classList.add('flip');el.innerHTML=`<h3>${s[0]}</h3>`+s[1].map(([n,p])=>`<div class="it"><span>${n}</span><b>${money(p)}</b><button class="add" data-a="${n}" data-p="${p}" aria-label="Add ${n}">+</button></div>`).join('')})}
+$('#tabs').innerHTML=Object.keys(book).map(k=>`<button>${k}</button>`).join('');
+const sets=[[['Tibetan Butter Tea',50],['Ginger Lemon Honey Tea',90],['Cappuccino',140],['Bubble Tea',190],['Cold Coffee',140]],[['Honey Chilli Potato',210],['Veg Spring Roll',200],['Classic Margherita',220],['Drums of Heaven',280],['Mushroom Alfredo (veg)',300]],[['Set Cheesecake',190],['Chocolate Brownie',120],['Nutella Waffle',220],['Mud Cake',120],['Carrot Cake',110]]];
+let picked=[];
+$('#go').onclick=()=>{const d=$$('.drum');$('#go').disabled=true;$('#take').hidden=true;$('#combo').textContent='';picked=[];d.forEach((el,i)=>{el.classList.add('spin');const t=setInterval(()=>el.firstChild.textContent=sets[i][Math.random()*5|0][0],90);setTimeout(()=>{clearInterval(t);el.classList.remove('spin');const p=sets[i][Math.random()*5|0];picked[i]=p;el.firstChild.textContent=p[0];if(i===2){$('#go').disabled=false;$('#take').hidden=false;$('#combo').textContent='Your table: '+money(picked.reduce((a,x)=>a+x[1],0))}},900+i*550)})};
+$('#take').onclick=()=>{picked.forEach(p=>add(p[0],p[1],true));toast('Three added to your order')};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.a)add(d.a,+d.p);if(d.t)time(d.t);if(b.parentNode.id==='tabs')open(b.textContent);if(d.i){cart[d.i].q++;draw()}if(d.d){if(!--cart[d.d].q)delete cart[d.d];draw()}});
+$('#open').onclick=()=>$('#drawer').classList.add('open');$('#x').onclick=()=>$('#drawer').classList.remove('open');
+$('#send').onclick=()=>{const k=Object.keys(cart),n=$('#nm').value.trim(),p=$('#ph').value.trim();if(!k.length)return $('#err').textContent='Add something first.';if(!n||p.replace(/\D/g,'').length<10)return $('#err').textContent='Please add your name and a 10 digit number.';$('#err').textContent='';const m=`Hi Lhasa Cafe! ${$('#type').value} order:\n`+k.map(x=>`• ${x} x${cart[x].q}`).join('\n')+`\nTotal shown ${$('#tot').textContent}\nName: ${n} (${p})`;window.open('https://wa.me/919899559544?text='+encodeURIComponent(m),'_blank')};
+time('morn');open('Breakfast');draw();
+</script></body></html>
